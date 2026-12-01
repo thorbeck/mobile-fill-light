@@ -70,3 +70,13 @@ Create and serve a production build:
 npm run build
 npm run preview
 ```
+
+## Deployment (GitHub Pages)
+
+This repository includes a GitHub Actions workflow at [.github/workflows/deploy-pages.yml](./.github/workflows/deploy-pages.yml) that builds and deploys to GitHub Pages when changes are pushed to `main`.
+
+To publish:
+
+1. In GitHub, keep **Settings → Pages → Source** set to **GitHub Actions**.
+2. Push to `main`.
+3. Wait for the **Deploy to GitHub Pages** workflow to complete.
