@@ -26,8 +26,9 @@ No accounts, tracking, backend or unnecessary features.
 
 - Edge-to-edge, uniform illumination.
 - Vertical swipe to adjust intensity.
-- Horizontal swipe to adjust color temperature.
+- Horizontal swipe to adjust color temperature (1800-4000 K, mired-scaled).
 - Double tap to toggle illumination.
+- Transient Kelvin indicator during temperature adjustment.
 - Screen wake lock.
 - Installable and offline-capable PWA.
 
@@ -37,7 +38,6 @@ No accounts, tracking, backend or unnecessary features.
 
 - [ ] Green/magenta tint adjustment.
 - [ ] Color temperature presets.
-- [ ] Perceptually consistent gesture adjustments.
 - [ ] Linear light intensity scaling.
 
 ### Interaction
